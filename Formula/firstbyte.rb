@@ -5,21 +5,21 @@
 class Firstbyte < Formula
   desc "Self-hostable daily news digest for your terminal and inbox"
   homepage "https://github.com/jntm7/firstbyte"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_darwin_amd64.tar.gz"
-      sha256 "65e1bde6bb2760d0af00aac16fb8304ca68a67f971cd46b1f915b3e61df5a569"
+      url "https://github.com/jntm7/firstbyte/releases/download/v0.2.0/firstbyte_0.2.0_darwin_amd64.tar.gz"
+      sha256 "da728dd4ebc5e7ce2ed9fb62e50a605c3244e981b45fa6ed20ed38a609f84b6e"
 
       define_method(:install) do
         bin.install "firstbyte"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_darwin_arm64.tar.gz"
-      sha256 "2d93ff4760c3e5b7fbd6263e2cb966c31529a023fa3b9def6e80798f183b74f1"
+      url "https://github.com/jntm7/firstbyte/releases/download/v0.2.0/firstbyte_0.2.0_darwin_arm64.tar.gz"
+      sha256 "2d7aabcf0c4a35f2e467d7edb6cc3d40ffe4a6f46ecbb61bd10d33f76d78d6cc"
 
       define_method(:install) do
         bin.install "firstbyte"
@@ -29,15 +29,15 @@ class Firstbyte < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_linux_amd64.tar.gz"
-      sha256 "5751127382783e683a066ab8aba933740f9011b0bd654bda8158a9c1ca851338"
+      url "https://github.com/jntm7/firstbyte/releases/download/v0.2.0/firstbyte_0.2.0_linux_amd64.tar.gz"
+      sha256 "8da407f6574f3a0446bfc70dd71d41412162f7e1e302213bb139d5e7a6bf794a"
       define_method(:install) do
         bin.install "firstbyte"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_linux_arm64.tar.gz"
-      sha256 "fbec81e96538ca0363fb627afb78ece485b503ee1f9ec178b17bbaf3566c6518"
+      url "https://github.com/jntm7/firstbyte/releases/download/v0.2.0/firstbyte_0.2.0_linux_arm64.tar.gz"
+      sha256 "509f213c7daebd193567b808a3118c5f15679104658a984f1bf954dd4e10c5fe"
       define_method(:install) do
         bin.install "firstbyte"
       end
