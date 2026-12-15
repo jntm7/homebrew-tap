@@ -11,7 +11,7 @@ class Firstbyte < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_darwin_amd64.tar.gz"
-      sha256 "90e217d32798792fbe8ca0f736be7e35b4f01d83da473e141885690a70235f64"
+      sha256 "65e1bde6bb2760d0af00aac16fb8304ca68a67f971cd46b1f915b3e61df5a569"
 
       define_method(:install) do
         bin.install "firstbyte"
@@ -19,7 +19,7 @@ class Firstbyte < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_darwin_arm64.tar.gz"
-      sha256 "ce1fe711f4faac573b42056576aac70816927c3a412f0b800513d5c2a120271b"
+      sha256 "2d93ff4760c3e5b7fbd6263e2cb966c31529a023fa3b9def6e80798f183b74f1"
 
       define_method(:install) do
         bin.install "firstbyte"
@@ -30,14 +30,14 @@ class Firstbyte < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_linux_amd64.tar.gz"
-      sha256 "0484a731ae7e15e85497b5f955d21fc10c4e316510f2fcd7f13630f6e2c7c5f2"
+      sha256 "5751127382783e683a066ab8aba933740f9011b0bd654bda8158a9c1ca851338"
       define_method(:install) do
         bin.install "firstbyte"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/jntm7/firstbyte/releases/download/v0.1.0/firstbyte_0.1.0_linux_arm64.tar.gz"
-      sha256 "249e27b3132f4fd6b23e050cbc47ccc76c4f409a10da1210dda23df97f98bf59"
+      sha256 "fbec81e96538ca0363fb627afb78ece485b503ee1f9ec178b17bbaf3566c6518"
       define_method(:install) do
         bin.install "firstbyte"
       end
